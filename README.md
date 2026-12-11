@@ -10,6 +10,12 @@ A console-based Tic-Tac-Toe game developed entirely in x86 Assembly Language usi
 The project extends traditional Tic-Tac-Toe with a rule-based computer opponent, stack-based undo and redo operations, animated replay, persistent score tracking, and an interactive colored console interface.
 
 ![Gameplay](screenshots/multiplayer.png)
+## Video Demonstration
+
+Watch the game in action, showcasing interactive gameplay,
+winning-line highlighting, score tracking, and animated replay.
+
+[![Watch Demo on LinkedIn](https://img.shields.io/badge/Watch_Gameplay_Demo-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://lnkd.in/p/dxy3gpaj)
 
 ## Features
 
